@@ -1,4 +1,3 @@
-## Recordings
 For getting the recording values provide query param "interval"
 
 **Hourly, day**  
