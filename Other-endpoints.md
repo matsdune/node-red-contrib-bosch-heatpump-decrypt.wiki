@@ -1,4 +1,3 @@
-## Other Endpoints
 ### GET /notifications
 ```json
 {
