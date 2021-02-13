@@ -1,4 +1,3 @@
-## Gateway
 ### GET /gateway/uuid
 ```json
 {
