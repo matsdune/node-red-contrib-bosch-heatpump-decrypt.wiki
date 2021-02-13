@@ -1,4 +1,3 @@
-## Heating Circuits
 ### GET /heatingCircuits
 List heating circuits
 ```json
