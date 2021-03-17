@@ -1,4 +1,5 @@
 ### GET /notifications
+Returns array of notification objects.
 ```json
 {
     "id": "/notifications",
